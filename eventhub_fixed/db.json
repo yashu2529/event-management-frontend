@@ -1,0 +1,52 @@
+{
+  "events": [
+    {
+      "id": "1",
+      "title": "Tech Innovation Summit",
+      "category": "Technology",
+      "date": "2027-01-18",
+      "time": "10:00",
+      "location": "Visakhapatnam",
+      "description": "Explore new ideas in technology, software, and digital innovation.",
+      "organizer": "EventHub Team"
+    },
+    {
+      "id": "2",
+      "title": "Creative Arts Festival",
+      "category": "Arts",
+      "date": "2027-02-07",
+      "time": "16:00",
+      "location": "Visakhapatnam",
+      "description": "A lively festival celebrating art, music, and local creativity.",
+      "organizer": "Arts Collective"
+    },
+    {
+      "id": "3",
+      "title": "Career & Networking Meet",
+      "category": "Business",
+      "date": "2027-02-20",
+      "time": "11:00",
+      "location": "Online",
+      "description": "Meet professionals, learn career skills, and grow your network.",
+      "organizer": "Career Connect"
+    },
+    {
+      "title": "music",
+      "category": "Sports",
+      "date": "2026-12-31",
+      "time": "18:00",
+      "location": "hyderabad",
+      "description": "\nGet ready for an unforgettable musical experience! Join us for an exciting music event featuring live performances, talented singers, energetic beats, and amazing entertainment.",
+      "organizer": "yashuu",
+      "id": "DSb95zK"
+    }
+  ],
+  "users": [
+    {
+      "name": "pravalli",
+      "email": "pravalli@gmail.com",
+      "password": "pravalli@2003",
+      "id": 1
+    }
+  ]
+}
