@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { useNavigate, useParams } from "react-router-dom";
 import api from "../services/api";
 
+
 const emptyEvent = {
   title: "", category: "Technology", date: "", time: "",
   location: "", description: "", organizer: ""
